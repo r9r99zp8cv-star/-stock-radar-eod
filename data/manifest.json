@@ -1,14 +1,24 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-06T18:04:00.294Z",
+  "checkedAt": "2026-12-07T08:52:56.303Z",
   "lastRunSucceeded": true,
-  "latestCompleteDate": "2026-12-04",
+  "latestCompleteDate": "2026-12-07",
   "sourceDates": {
-    "TWSE": "2026-12-04",
-    "TPEX": "2026-12-04"
+    "TWSE": "2026-12-07",
+    "TPEX": "2026-12-07"
   },
   "warnings": [],
   "entries": [
+    {
+      "date": "2026-12-07",
+      "exchange": "TPEX",
+      "capturedAt": "2026-12-07T08:52:56.274Z"
+    },
+    {
+      "date": "2026-12-07",
+      "exchange": "TWSE",
+      "capturedAt": "2026-12-07T08:52:43.362Z"
+    },
     {
       "date": "2026-12-04",
       "exchange": "TPEX",
