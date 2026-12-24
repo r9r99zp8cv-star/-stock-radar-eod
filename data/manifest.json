@@ -1,13 +1,15 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-24T14:49:22.777Z",
-  "lastRunSucceeded": true,
+  "checkedAt": "2026-12-24T16:42:42.431Z",
+  "lastRunSucceeded": false,
   "latestCompleteDate": "2026-12-24",
   "sourceDates": {
-    "TWSE": "2026-12-24",
+    "TWSE": "2026-12-23",
     "TPEX": "2026-12-24"
   },
-  "warnings": [],
+  "warnings": [
+    "TWSE/TPEx official dates differ (2026-12-23 / 2026-12-24); each valid file is retained, run marked partial"
+  ],
   "entries": [
     {
       "date": "2026-12-24",
