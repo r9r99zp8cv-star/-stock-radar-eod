@@ -1,16 +1,19 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-30T07:11:12.599Z",
-  "lastRunSucceeded": false,
-  "latestCompleteDate": "2026-12-29",
+  "checkedAt": "2026-12-30T15:03:18.164Z",
+  "lastRunSucceeded": true,
+  "latestCompleteDate": "2026-12-30",
   "sourceDates": {
     "TWSE": "2026-12-30",
-    "TPEX": null
+    "TPEX": "2026-12-30"
   },
-  "warnings": [
-    "TPEX: official dataset unavailable or incomplete (official HTTP 525); existing files retained"
-  ],
+  "warnings": [],
   "entries": [
+    {
+      "date": "2026-12-30",
+      "exchange": "TPEX",
+      "capturedAt": "2026-12-30T15:03:18.086Z"
+    },
     {
       "date": "2026-12-30",
       "exchange": "TWSE",
