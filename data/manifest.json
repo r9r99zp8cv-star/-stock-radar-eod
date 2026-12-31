@@ -1,16 +1,19 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-31T07:14:22.599Z",
-  "lastRunSucceeded": false,
-  "latestCompleteDate": "2026-12-30",
+  "checkedAt": "2026-12-31T15:15:28.113Z",
+  "lastRunSucceeded": true,
+  "latestCompleteDate": "2026-12-31",
   "sourceDates": {
     "TWSE": "2026-12-31",
-    "TPEX": "2026-12-30"
+    "TPEX": "2026-12-31"
   },
-  "warnings": [
-    "TWSE/TPEx official dates differ (2026-12-31 / 2026-12-30); each valid file is retained, run marked partial"
-  ],
+  "warnings": [],
   "entries": [
+    {
+      "date": "2026-12-31",
+      "exchange": "TPEX",
+      "capturedAt": "2026-12-31T15:15:28.086Z"
+    },
     {
       "date": "2026-12-31",
       "exchange": "TWSE",
